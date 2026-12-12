@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.spec
+.venv/
+venv/
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Données locales
+*.log
+*.tmp
