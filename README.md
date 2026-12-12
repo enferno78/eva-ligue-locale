@@ -67,4 +67,4 @@ The program also throttles Liquipedia reads according to its API limits; it does
 
 ## License
 
-Copyright (C) 2026 scotty. This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See [`LICENSE`](LICENSE) for the complete license text.
+Copyright (C) 2026 enferno. This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See [`LICENSE`](LICENSE) for the complete license text.
