@@ -1,0 +1,172 @@
+EVA Ligue Locale 2.7
+====================
+
+Le programme prepare les pages Liquipedia des ligues locales EVA (page du mois + classement du split)
+a partir de la partie publique de competitive.eva.gg. Il ne publie jamais rien : c'est toi qui publies.
+
+
+Installation (la premiere fois et a chaque mise a jour)
+-------------------------------------------------------
+1. Il faut Python : https://www.python.org/downloads/ (coche "Add python.exe to PATH").
+   Prends-le sur python.org plutot que dans le Microsoft Store.
+2. Decompresse le zip, puis double-clic sur "Installer EVA Ligue Locale.pyw".
+3. Choisis les raccourcis (bureau, menu Demarrer, lancement avec Windows) et clique sur "Installer".
+Le programme est copie dans %LOCALAPPDATA%\Programs\EVA Ligue Locale (pas besoin d'etre administrateur).
+Tu peux ensuite supprimer le dossier telecharge.
+Pour une mise a jour : ferme le programme, puis meme chose avec le nouveau zip ("Mettre a jour").
+Tes reglages sont toujours gardes.
+Pour desinstaller : Parametres Windows > Applications installees > EVA Ligue Locale,
+ou relance l'installateur et clique sur "Desinstaller".
+A la desinstallation, il te demande si tu veux aussi supprimer tes reglages (referents, noms d'equipes...).
+
+Sans installateur : double-clic sur "EVA Ligue Locale.pyw" marche aussi.
+
+
+Premier lancement
+-----------------
+Un assistant en 3 etapes s'ouvre :
+1. le script Chrome (facultatif, voir plus bas) ;
+2. les referents des salles (pseudo Discord, utilise dans les messages "infos manquantes") ;
+3. la preparation automatique et le dossier ou enregistrer les pages.
+Tu peux le relancer avec Aide > Assistant de demarrage.
+
+
+L'ecran "Mois" (ecran principal)
+--------------------------------
+1. Choisis le mois en haut (le nombre de villes est indique).
+2. "Preparer le mois" : le programme prepare, ville apres ville, la page du mois
+   (League_Local/annee/Ville/Mois) et la page de classement du split (League_Local/annee/Rankings/Ville/Split_N),
+   puis regarde sur Liquipedia (sans rien modifier) ce qui existe deja.
+3. Chaque ville a une couleur :
+   - vert   : tout est a jour sur Liquipedia, rien a faire ;
+   - orange : a publier (page ou classement "a creer" / "a MAJ") ;
+   - rouge  : infos manquantes sur le site EVA (ou erreur) ;
+   - gris   : pas encore preparee.
+   Colonnes "Modeles", "Page" et "Class." : la liste a cocher de la ville. Elles passent a "OK"
+   toutes seules quand c'est fait sur Liquipedia ("Reverifier sur Liquipedia" pour mettre a jour,
+   sans recharger le site EVA).
+4. Clic droit sur une ville : tout ce qu'on peut faire (copier et ouvrir la page ou le classement, voir les
+   differences avec Liquipedia, creer les modeles d'equipe, copier le message au referent, recharger la ville,
+   ouvrir la ligue sur le site EVA...). Double-clic : copie la page et ouvre l'edition sur Liquipedia.
+5. Sur Liquipedia : clique dans la zone de texte, Ctrl+V (ou rien a faire avec le script Chrome),
+   verifie l'apercu et publie. Cree d'abord les modeles d'equipe manquants ("Modeles a creer...").
+"Plus" : copier tous les messages aux referents, enregistrer toutes les pages dans un dossier (.txt).
+Le resultat de chaque mois est garde : en relancant le programme, les couleurs sont deja la, sans
+recharger le site.
+"Voir les differences" : en rouge ce qui est sur Liquipedia, en vert ce que le programme a prepare.
+Ce qui a ete ajoute a la main sur Liquipedia apparait aussi en rouge : garde-le si tu remplaces la page.
+
+
+Infos que les salles n'ont pas mises a jour
+-------------------------------------------
+Match sans score, maps manquantes, classement vide, equipe sans joueurs, ligue passee mais pas "Termine",
+ligue du mois pas creee... : la ville est en rouge. Clic droit > "Copier le message au referent" donne un
+message pret a envoyer (avec le pseudo du referent s'il est dans les reglages).
+Quand la salle a corrige : clic droit > "Recharger cette ville".
+
+
+Equipes au meme nom dans plusieurs villes
+-----------------------------------------
+Si deux equipes differentes (pas les memes joueurs) ont le meme nom, le programme ajoute la ville entre
+parentheses, par exemple "Up (Amiens)". Si le modele "Up" existe deja et que sa page Liquipedia indique
+sa ville, cette ville garde "Up". Ces noms sont gardes (Fichier > Reglages > Equipes).
+
+
+Creer un modele d'equipe en 3 clics
+-----------------------------------
+1. Une seule fois : Outils > Favori "Remplir modele EVA", puis dans Chrome : Ctrl+Maj+O > menu en haut a
+   droite > "Ajouter un favori", nom "Remplir modele EVA", URL : colle (Ctrl+V).
+   Ctrl+Maj+B affiche la barre de favoris. (Inutile si tu as le script Chrome.)
+2. Pour chaque equipe : "Remplir sur Liquipedia" (fenetre "Modeles a creer...") : Special:TeamTemplate s'ouvre.
+3. Clique sur le favori : Name, Template Name, Bracket Display Name et Short Name se remplissent
+   (le favori lit les valeurs dans l'adresse de la page : il n'a pas besoin du presse-papiers).
+   Verifie (le Short Name est une proposition), puis clique toi-meme sur "Create templates".
+Le programme, le favori et le script ne cliquent jamais sur "Create templates" ni sur "Save" a ta place.
+
+
+Script Chrome (le code se colle tout seul)
+------------------------------------------
+Avec l'extension Tampermonkey, quand le programme ouvre une page Liquipedia :
+page d'edition -> code colle puis apercu ; Special:TeamTemplate -> formulaire rempli.
+Installation : Outils > Script Chrome..., puis suis les etapes affichees.
+Le script est aussi dans ce dossier : "EVA Ligue Locale.user.js".
+Il n'agit que sur les pages League_Local/... (et ta page perso User:..., pour tester) ouvertes par le programme.
+Version 2.7 : reinstalle le script (version 1.2 dans Tampermonkey).
+Les modeles d'equipe n'utilisent plus le presse-papiers. Pour coller une page, le script a besoin que Chrome
+autorise liquipedia.net a lire le presse-papiers. Attention : cette autorisation vaut pour toute la page
+Liquipedia (y compris ses publicites). Si tu preferes ne pas la donner, refuse-la : le script affiche alors
+un bouton, et tu peux toujours coller toi-meme avec Ctrl+V.
+
+
+Preparation automatique
+-----------------------
+Case "Preparation automatique" (ecran Mois) : laisse le programme ouvert (il peut etre reduit).
+Au lancement, il n'analyse pas les salles ; ensuite, toutes les 30 minutes, il regarde le site. Quand toutes
+les ligues d'un mois sont terminees (ou 2 jours apres la fin du mois si une salle a oublie "Termine"),
+il prepare le mois tout seul, une seule fois, puis il clignote dans la barre des taches.
+Une fois par jour, il reverifie les salles qui n'avaient pas mis leurs infos a jour ; il ne se montre
+que si une salle a corrige.
+Pour qu'il soit toujours ouvert : coche "Lancer avec Windows" dans l'installateur (il demarre reduit).
+Le programme ne peut etre ouvert qu'une fois a la fois (pour ne pas doubler les requetes sur le site EVA).
+
+
+Onglet "Une ligue"
+------------------
+Pour un cas particulier : colle l'ID ou le lien d'un tournoi, ou choisis une ville ("Nouveau mois",
+"Tous les mois...", "Notabilite..."). Onglet Liquipedia : "Copier le code", "Copier une section",
+"Copier et ouvrir l'edition", "Verifier les equipes", "Comparer avec Liquipedia".
+
+
+Reglages
+--------
+Fichier > Reglages... :
+- General : preparation automatique, pause entre deux villes, dossier des pages, heures, tier, drapeau ;
+- Villes : nom Liquipedia de chaque salle, serie (ex. "Chti" -> Chti League), referent ;
+- Equipes / Joueurs / Maps : noms a utiliser sur Liquipedia quand ils different du site ;
+- Points et splits : points par place et mois de chaque split.
+Choisis une ligne, modifie les cases en dessous (c'est pris en compte tout de suite), puis "Enregistrer".
+Les reglages sont dans %APPDATA%\EVA Ligue Locale (Fichier > Ouvrir le fichier des reglages, pour les
+utilisateurs avances). Ils sont gardes quand tu mets le programme a jour.
+
+
+Securite
+--------
+- Le programme ne parle qu'a competitive.eva.gg, play.toornament.com et liquipedia.net, en HTTPS verifie,
+  sans suivre de redirection, avec des reponses de taille limitee.
+- Il ne publie rien, ne cree rien sur Liquipedia et ne demande aucun mot de passe.
+- Les noms venant du site (equipes, joueurs...) sont nettoyes avant d'aller dans les pages Liquipedia,
+  les messages Discord (pas de @everyone) et les fichiers CSV (pas de formule Excel).
+- Il n'ouvre que des liens web (http/https). Un lien qui vient du site EVA et mene vers un autre site
+  (site ou Discord d'une salle...) demande d'abord ton accord, avec le vrai nom du site.
+- Les textes du site sont raccourcis et nettoyes des caracteres invisibles qui inversent le texte.
+- Il ignore les fichiers .py qui trainent a cote de lui.
+- Une reponse qui arrive trop lentement (plus d'une minute) est abandonnee.
+- Partage le programme uniquement sous forme du zip d'origine, avec son empreinte SHA-256
+  (Aide > A propos). Pour verifier une copie recue, demande a Windows (le programme lui-meme pourrait
+  mentir s'il a ete modifie) : dans le dossier, clic droit > "Ouvrir dans le Terminal", puis
+      Get-FileHash '.\EVA Ligue Locale.pyw'
+  Si l'empreinte affichee est differente de celle donnee par l'auteur, le fichier a ete modifie : ne l'utilise pas.
+
+
+Respect du site EVA
+-------------------
+EVA France a accepte qu'on lise la partie publique du site, a condition de ne pas le surcharger.
+Le programme :
+- n'envoie qu'une requete a la fois, avec au moins 0,5 seconde entre deux (2 par seconde au maximum) ;
+- attend plus longtemps si le site met plus de 2 secondes a repondre ;
+- si le site demande de ralentir, attend le temps demande puis reessaie une seule fois ;
+- apres 3 erreurs du site d'affilee, ne le contacte plus pendant 5 minutes.
+Liquipedia : une lecture toutes les 2 secondes au plus (30 secondes pour les verifications d'equipes),
+et jamais de modification automatique.
+
+
+Creer un .exe (facultatif, pour les utilisateurs avances)
+--------------------------------------------------------
+Dans ce dossier, clic droit dans un espace vide > "Ouvrir dans le Terminal", puis colle :
+
+py -m venv .venv_build
+.\.venv_build\Scripts\python.exe -m pip install --upgrade pip pyinstaller
+.\.venv_build\Scripts\python.exe -m PyInstaller --noconfirm --clean --onedir --windowed --noupx --name "EVA Ligue Locale" --icon "EVA Ligue Locale.ico" --add-data "EVA Ligue Locale.ico;." --version-file version_info.txt eva_ligue_locale.py
+explorer ".\dist\EVA Ligue Locale"
+
+Le programme est dans dist\EVA Ligue Locale\EVA Ligue Locale.exe (garde tout le dossier ensemble).
