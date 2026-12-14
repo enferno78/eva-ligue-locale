@@ -72,7 +72,7 @@ PAGE_URL = SOURCES[DEFAULT_SOURCE]["page"]
 
 def source_of(source):
     return SOURCES.get(source) or SOURCES[DEFAULT_SOURCE]
-USER_AGENT = "EVA-Ligue-Locale/2.7 (+https://github.com/enferno78/eva-ligue-locale)"
+USER_AGENT = "EVA-Ligue-Locale/2.8 (+https://github.com/enferno78/eva-ligue-locale)"
 PAGE_SIZE = 50
 TIMEOUT = 20
 
@@ -1248,7 +1248,7 @@ def app_dir():
 
 
 APP_NAME = "EVA Ligue Locale"
-APP_VERSION = "2.7"
+APP_VERSION = "2.8"
 
 
 def data_dir():

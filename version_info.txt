@@ -15,14 +15,14 @@ VSVersionInfo(
   kids=[
     StringFileInfo([
       StringTable('040C04B0', [
-        StringStruct('CompanyName', 'enferno'),
+        StringStruct('CompanyName', 'scotty'),
         StringStruct('FileDescription', 'EVA Ligue Locale - pages Liquipedia des ligues locales EVA'),
-        StringStruct('FileVersion', '2.7.0.0'),
+        StringStruct('FileVersion', '2.8.0.0'),
         StringStruct('InternalName', 'EVA Ligue Locale'),
-        StringStruct('LegalCopyright', '(c) 2026 enferno'),
+        StringStruct('LegalCopyright', '(c) 2026 scotty'),
         StringStruct('OriginalFilename', 'EVA Ligue Locale.exe'),
         StringStruct('ProductName', 'EVA Ligue Locale'),
-        StringStruct('ProductVersion', '2.7.0.0')
+        StringStruct('ProductVersion', '2.8.0.0')
       ])
     ]),
     VarFileInfo([VarStruct('Translation', [0x040C, 1200])])

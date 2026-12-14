@@ -1,4 +1,4 @@
-EVA Ligue Locale 2.7
+EVA Ligue Locale 2.8
 ====================
 
 Le programme prepare les pages Liquipedia des ligues locales EVA (page du mois + classement du split)
@@ -92,7 +92,7 @@ page d'edition -> code colle puis apercu ; Special:TeamTemplate -> formulaire re
 Installation : Outils > Script Chrome..., puis suis les etapes affichees.
 Le script est aussi dans ce dossier : "EVA Ligue Locale.user.js".
 Il n'agit que sur les pages League_Local/... (et ta page perso User:..., pour tester) ouvertes par le programme.
-Version 2.7 : reinstalle le script (version 1.2 dans Tampermonkey).
+Version 2.7 et plus : reinstalle le script (version 1.2 dans Tampermonkey).
 Les modeles d'equipe n'utilisent plus le presse-papiers. Pour coller une page, le script a besoin que Chrome
 autorise liquipedia.net a lire le presse-papiers. Attention : cette autorisation vaut pour toute la page
 Liquipedia (y compris ses publicites). Si tu preferes ne pas la donner, refuse-la : le script affiche alors
