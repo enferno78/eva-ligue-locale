@@ -1,22 +1,21 @@
-# Python
+# Fichiers générés par Python et PyInstaller
 __pycache__/
-*.py[cod]
-*.egg-info/
+*.pyc
 build/
 dist/
 *.spec
 .venv/
-venv/
 
-# Windows
+# Réglages personnels : ne jamais les publier (pseudos des référents, noms d'équipes, etc.)
+liquipedia_config.json
+eva_suivi.json
+liquipedia_equipes.json
+
+# Fichiers système et éditeurs
 Thumbs.db
 desktop.ini
 *.lnk
-
-# Éditeurs
 .vscode/
 .idea/
-
-# Données locales
 *.log
 *.tmp

@@ -72,7 +72,7 @@ PAGE_URL = SOURCES[DEFAULT_SOURCE]["page"]
 
 def source_of(source):
     return SOURCES.get(source) or SOURCES[DEFAULT_SOURCE]
-USER_AGENT = "EVA-Ligue-Locale/1.0 (programme Python)"
+USER_AGENT = "EVA-Ligue-Locale/2.7 (+https://github.com/enferno78/eva-ligue-locale)"
 PAGE_SIZE = 50
 TIMEOUT = 20
 
@@ -2544,7 +2544,7 @@ class LiquipediaError(Exception):
 
 def lp_user_agent(cfg=None):
     """Liquipedia demande un User-Agent qui nomme l'outil (et idéalement un contact, réglage « contact_liquipedia »)."""
-    ua = "EVA-Ligue-Locale/" + APP_VERSION + " (Liquipedia EVA editor tool; python-urllib)"
+    ua = "EVA-Ligue-Locale/" + APP_VERSION + " (+https://github.com/enferno78/eva-ligue-locale; Liquipedia EVA editor tool)"
     contact = re.sub(r"[^\w@.\-+: /]", "", str((cfg or {}).get("contact_liquipedia") or ""))[:80].strip()
     return f"{ua[:-1]}; contact: {contact})" if contact else ua
 
