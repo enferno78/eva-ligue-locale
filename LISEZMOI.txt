@@ -7,7 +7,7 @@ a partir de la partie publique de competitive.eva.gg. Il ne publie jamais rien :
 
 Installation (la premiere fois et a chaque mise a jour)
 -------------------------------------------------------
-1. Il faut Python : https://www.python.org/downloads/ (coche "Add python.exe to PATH").
+1. Il faut Python 3.12 : https://www.python.org/downloads/ (coche "Add python.exe to PATH").
    Prends-le sur python.org plutot que dans le Microsoft Store.
 2. Decompresse le zip, puis double-clic sur "Installer EVA Ligue Locale.pyw".
 3. Choisis les raccourcis (bureau, menu Demarrer, lancement avec Windows) et clique sur "Installer".
@@ -19,7 +19,8 @@ Pour desinstaller : Parametres Windows > Applications installees > EVA Ligue Loc
 ou relance l'installateur et clique sur "Desinstaller".
 A la desinstallation, il te demande si tu veux aussi supprimer tes reglages (referents, noms d'equipes...).
 
-Sans installateur : double-clic sur "EVA Ligue Locale.pyw" marche aussi.
+Sans installateur : double-clic sur "eva_ligue_locale.py" marche aussi (une fenetre noire peut apparaitre).
+L'installateur fabrique lui-meme le fichier "EVA Ligue Locale.pyw" a partir de eva_ligue_locale.py.
 
 
 Premier lancement

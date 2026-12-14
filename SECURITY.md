@@ -24,6 +24,6 @@ Seule la dernière version publiée (Release) reçoit les corrections de sécuri
 Les versions officielles sont publiées uniquement dans la section **Releases** de ce dépôt.
 Chaque Release indique l'empreinte SHA-256 du zip. Pour vérifier un fichier sous Windows :
 
-    Get-FileHash '.\EVA Ligue Locale.pyw'
+    Get-FileHash '.\EVA Ligue Locale 2.7.zip'
 
 Si l'empreinte ne correspond pas à celle de la Release, n'utilise pas le fichier.

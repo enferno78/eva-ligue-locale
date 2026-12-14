@@ -10,7 +10,7 @@ participants, matchs) prête à coller. Les correspondances de noms (séries,
 équipes, maps…) se règlent dans liquipedia_config.json, rangé dans
 %APPDATA%\\EVA Ligue Locale (il survit aux mises à jour du programme).
 
-Aucune dépendance externe : Python 3.8+ avec Tkinter (inclus sous Windows).
+Aucune dépendance externe : Python 3.12 recommandé (3.8+ fonctionne), avec Tkinter (inclus sous Windows).
 Installer : double-clic sur « Installer EVA Ligue Locale.pyw » (voir LISEZMOI.txt).
 """
 

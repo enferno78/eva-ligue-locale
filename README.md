@@ -6,19 +6,19 @@ It is not affiliated with EVA France or Liquipedia. It never publishes anything:
 
 ## Installation (Windows)
 
-1. Install Python from [python.org](https://www.python.org/downloads/) and tick "Add python.exe to PATH". Avoid the Microsoft Store version.
+1. Install **Python 3.12** from [python.org](https://www.python.org/downloads/) and tick "Add python.exe to PATH". Avoid the Microsoft Store version.
 2. Download the latest version from the **Releases** section of this repository, then unzip it.
 3. Double-click "Installer EVA Ligue Locale.pyw" and choose your shortcuts.
 
 The program is installed in `%LOCALAPPDATA%\Programs\EVA Ligue Locale`, without administrator rights. To update, close the program and run the installer again: your settings are kept.
 
-Without the installer, double-clicking "EVA Ligue Locale.pyw" is enough.
+Without the installer, double-clicking "eva_ligue_locale.py" is enough (a console window may appear). The installer creates "EVA Ligue Locale.pyw" from "eva_ligue_locale.py": the repository keeps a single code file.
 
 ## Verify the program
 
 Before using a downloaded file, compare its SHA-256 hash with the one published in the Release:
 
-    Get-FileHash '.\EVA Ligue Locale.pyw'
+    Get-FileHash '.\EVA Ligue Locale 2.7.zip'
 
 If they differ, do not use the file.
 
@@ -47,7 +47,7 @@ With the Tampermonkey extension, the `EVA Ligue Locale.user.js` script pastes th
 With PyInstaller, from the program folder:
 
     pip install pyinstaller
-    pyinstaller --onefile --windowed --icon "EVA Ligue Locale.ico" --version-file version_info.txt "EVA Ligue Locale.pyw"
+    pyinstaller --onefile --windowed --icon "EVA Ligue Locale.ico" --version-file version_info.txt "eva_ligue_locale.py"
 
 ## Tests
 
@@ -55,7 +55,7 @@ The `tests/` folder contains automated tests. Example:
 
     python tests\test_security4.py "path\to\the\folder"
 
-Tested with Python 3.12 (compatible with 3.8 and later).
+Tested with Python 3.12 (also compatible with 3.8+).
 
 ## Security
 
